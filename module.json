@@ -1,0 +1,11 @@
+{
+    "name": "Mgviolinmaker",
+    "alias": "mgviolinmaker",
+    "description": "Mgviolinmaker \u2014 a standalone violin-maker portfolio child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Mgviolinmaker\\Providers\\MgviolinmakerTemplateServiceProvider"
+    ],
+    "files": []
+}

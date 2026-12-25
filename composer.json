@@ -1,0 +1,25 @@
+{
+    "name": "microweber-templates/mgviolinmaker",
+    "description": "Mgviolinmaker — a standalone violin-maker portfolio child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "violinmaker",
+        "portfolio",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://mgviolinmaker.sites.microweber.page/",
+        "target-dir": "Mgviolinmaker"
+    },
+    "license": "MIT"
+}

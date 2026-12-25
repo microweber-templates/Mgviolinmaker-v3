@@ -1,0 +1,75 @@
+/* =============================================================================
+   Mgviolinmaker — standalone identity CSS.
+   Ported from the legacy MGviolinmaker (Big-child) template and scoped under
+   body.Mgviolinmaker so it never leaks into the admin or sibling templates.
+   The home page is assembled from Base layout-module skins (each self-styled);
+   this file carries only the template's own identity: Jost typography on the
+   palette tokens plus the footer / scroll-to-top helpers from the legacy
+   custom.css.
+   ============================================================================= */
+
+body.Mgviolinmaker {
+    margin: 0;
+    font-family: var(--mw-font-family-sans-serif, "Jost", sans-serif);
+    font-size: var(--mw-body-font-size, 16px);
+    color: var(--mw-body-color, #000000);
+    background: var(--mw-background-color, #ffffff);
+    line-height: var(--mw-line-height, 1.5);
+}
+
+body.Mgviolinmaker img {
+    max-width: 100%;
+}
+
+body.Mgviolinmaker h1,
+body.Mgviolinmaker h2,
+body.Mgviolinmaker h3,
+body.Mgviolinmaker h4,
+body.Mgviolinmaker h5,
+body.Mgviolinmaker h6 {
+    font-family: var(--mw-font-family-sans-serif, "Jost", sans-serif);
+    color: var(--mw-heading-color, #000000);
+}
+
+body.Mgviolinmaker a {
+    color: var(--mw-link-color, #f4a261);
+}
+
+/* The editable home-content region keeps a minimum height so Live-Edit can
+   drop modules even before the demo content is imported. */
+body.Mgviolinmaker .edit.main-content {
+    min-height: 200px;
+}
+
+/* ----- Footer skin helpers (ported from legacy custom.css) ----- */
+body.Mgviolinmaker .footer-skin-default ul li a {
+    color: #2b2b2b;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+body.Mgviolinmaker .footer-skin-link ul,
+body.Mgviolinmaker .footer_skin ul {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+    list-style-type: none;
+}
+
+body.Mgviolinmaker .footer-skin-link ul li a {
+    padding: 0 10px;
+    color: #919191;
+}
+
+body.Mgviolinmaker .footer_skin ul li a {
+    padding: 0 10px;
+}
+
+/* ----- Scroll-to-top button ----- */
+body.Mgviolinmaker #to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 30;
+    display: none;
+}
